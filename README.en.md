@@ -10,7 +10,7 @@
   <a href="https://github.com/moonrize1428/supergen_united_release/releases/latest"><img src="https://img.shields.io/github/v/release/moonrize1428/supergen_united_release?include_prereleases&label=download" alt="Download"></a>
   <img src="https://img.shields.io/badge/Android-APK-3DDC84?logo=android&logoColor=white" alt="Android">
   <img src="https://img.shields.io/badge/PC-Windows%20%7C%20macOS%20%7C%20Linux-6E40C9" alt="PC">
-  <img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="License">
+  <img src="https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-orange" alt="License">
 </p>
 
 ---
@@ -61,4 +61,6 @@ Get it from [**Releases**](https://github.com/moonrize1428/supergen_united_relea
 
 ## License
 
-[Apache License 2.0](LICENSE)
+[PolyForm Noncommercial License 1.0.0](LICENSE)
+
+Free to use, modify and share for personal, study, hobby and other noncommercial purposes. **Commercial use is not permitted.**
