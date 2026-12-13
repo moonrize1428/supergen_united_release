@@ -64,3 +64,5 @@ Get it from [**Releases**](https://github.com/moonrize1428/supergen_united_relea
 [PolyForm Noncommercial License 1.0.0](LICENSE)
 
 Free to use, modify and share for personal, study, hobby and other noncommercial purposes. **Commercial use is not permitted.**
+
+Anything you create with SGU (character cards, personas, modules, plugins, generated images, etc.) is not covered by this license and may be used freely, including commercially.
