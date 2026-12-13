@@ -23,27 +23,30 @@ Describe what you want, and the AI reads and edits the fields for you; the resul
 
 ## Features
 
-### ✍️ Build cards with AI
-- Create characters, personas, modules and plugins through chat — the AI opens only the fields it needs and edits them in place
-- AI lorebook editing, regex batch edits, reference other characters, attach reference material (paste or drag & drop)
-- Undo and version history
-- Card review and script syntax check to catch what would break in RisuAI
+### 1) Build character cards and assets with an LLM
+- Work on **character cards, personas, modules and plugins** together in one project.
+- Describe what you want, and the AI opens only the fields it needs and writes or edits them for you.
+- With **NovelAI integration**, create character icons and extra asset images in the same app.
+- Export the finished result straight to RisuAI.
 
-### 🔌 Many AI providers
-- Multiple providers and models, several API keys per provider
-- Cache-optimized prompts to cut cost, with a live token usage view
-- Automatic retry, long-response continuation, and recovery after interruption
+### 2) Easy for beginners, powerful for heavy users
+- No card-making experience needed: finish a card just by chatting.
+- Plenty of tools for power users, too:
+  - AI lorebook editing, regex batch edits, referencing other characters
+  - Card review and script syntax check to catch what would break in RisuAI
+  - Undo and version history, token usage view, cache-optimized prompts to cut cost
+  - Inpaint, Enhance, upscale, Precise Reference, batch image generation for modules
+  - PC ↔ mobile sync and AI web browsing *(experimental)*
 
-### 🎨 NovelAI image generation
-- Preset folders, templates and character blocks for consistent results
-- Inpaint, Enhance, upscale and Precise Reference
-- Batch image generation for modules, with Anlas cost preview
+### 3) Presets, templates and references out of the box
+- Starter templates for characters and personas.
+- Built-in presets and base templates for image generation.
+- Built-in reference material (RisuAI syntax and more) so the AI gets it right from the start.
 
-### 🔄 Sync and more
-- PC ↔ mobile sync *(experimental, end-to-end encrypted)*
-- AI web browsing *(experimental, PC only)*
-- Project export (`.sguproj`) and backup
-- UI in 한국어 · English · 日本語 · 中文
+### 4) Many providers, one connection to start
+- Connect to a wide range of AI providers and models.
+- No complicated setup: **connect a single provider** and start creating right away.
+- Multiple API keys per provider, automatic retry, and long-response continuation.
 
 ## Download
 
