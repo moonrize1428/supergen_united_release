@@ -54,8 +54,12 @@
 
 | 플랫폼 | 파일 |
 |---|---|
-| Android | `.apk` |
-| Windows · macOS · Linux | `.zip` / `.tar.gz` |
+| Android | `SGU-<버전>-android.apk` |
+| Windows | `SGU-<버전>-win-x64-setup.exe` (설치판) · `SGU-<버전>-win-x64.7z` (압축판) |
+| macOS | `SGU-<버전>-mac-arm64.zip` (Apple Silicon) · `SGU-<버전>-mac-x64.zip` (Intel) |
+| Linux | `SGU-<버전>-linux-x64.AppImage` · `SGU-<버전>-linux-x64.tar.xz` |
+
+1.5.6 부터는 앱이 새 버전을 스스로 확인해 알려 줍니다(설정 › 업데이트 확인).
 
 > AI 기능을 쓰려면 사용할 프로바이더의 API 키가, 이미지 생성에는 NovelAI 구독이 필요합니다.
 
