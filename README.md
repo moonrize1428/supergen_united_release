@@ -45,17 +45,6 @@
 - 프로젝트 내보내기(`.sguproj`) · 백업
 - 한국어 · English · 日本語 · 中文 화면
 
-<details>
-<summary>🔞 성인 사용자용 기능 (펼치기)</summary>
-
-<br>
-
-- 성인향 캐릭터 · 페르소나 시작 템플릿
-- 성인향 이미지 프리셋 · 베이스 템플릿
-
-> 해당 기능은 성인 사용자를 위한 것이며, 각 AI · 이미지 서비스의 이용약관을 지켜 사용해 주세요.
-</details>
-
 ## 다운로드
 
 [**Releases**](https://github.com/moonrize1428/supergen_united_release/releases) 에서 받을 수 있습니다.

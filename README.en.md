@@ -45,17 +45,6 @@ Describe what you want, and the AI reads and edits the fields for you; the resul
 - Project export (`.sguproj`) and backup
 - UI in 한국어 · English · 日本語 · 中文
 
-<details>
-<summary>🔞 Features for adult users (expand)</summary>
-
-<br>
-
-- Adult-oriented character and persona starter templates
-- Adult-oriented image presets and base templates
-
-> These features are for adult users only. Please follow the terms of service of each AI and image service you use.
-</details>
-
 ## Download
 
 Get it from [**Releases**](https://github.com/moonrize1428/supergen_united_release/releases).
