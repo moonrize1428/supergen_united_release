@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">한국어</a> · <b>English</b>
+  <a href="README.ko.md">한국어</a> · <b>English</b> · <a href="README.ja.md">日本語</a>
 </p>
 
 <p align="center">
@@ -15,38 +15,41 @@
 
 ---
 
-## What is SuperGen UNITED?
+## Overview: SuperGen UNITED
 
-**SGU (SuperGen UNITED)** is a workshop for building **character cards, modules, plugins and personas** for [RisuAI](https://github.com/kwaroran/RisuAI) by chatting with an AI.
-Describe what you want, and the AI reads and edits the fields for you; the result exports straight to RisuAI.
-**NovelAI image generation** is built in, so the writing and the art come together in one app.
+**SGU (SuperGen UNITED)** is an AI tool that helps you create **character cards, modules, plugins and personas** for [RisuAI](https://github.com/kwaroran/RisuAI).
+No background knowledge is needed: just type what you want or what to change, and the LLM reads the fields itself and writes or edits them — so you can build new material from scratch or reshape existing material exactly the way you like.
 
-## Features
+## Key features
 
-### 1) Build character cards and assets with an LLM
-- Work on **character cards, personas, modules and plugins** together in one project.
-- Describe what you want, and the AI opens only the fields it needs and writes or edits them for you.
-- With **NovelAI integration**, create character icons and extra asset images in the same app.
-- Export the finished result straight to RisuAI.
+### 1) Character cards and material made with an LLM
+- Work on **character cards, personas, modules and plugins** together in a single project
+- Ask for what you want in the workroom, and the AI opens only the fields it needs and writes or edits them itself
+- **Integrated with NovelAI** to create character icons and additional asset images as well
+- Finished results can be used in RisuAI as they are, with no extra editing
 
-### 2) Easy for beginners, powerful for heavy users
-- No card-making experience needed: finish a card just by chatting.
-- Plenty of tools for power users, too:
-  - AI lorebook editing, regex batch edits, referencing other characters
-  - Card review and script syntax check to catch what would break in RisuAI
-  - Undo and version history, token usage view, cache-optimized prompts to cut cost
-  - Inpaint, Enhance, upscale, Precise Reference, batch image generation for modules
-  - PC ↔ mobile sync and AI web browsing *(experimental)*
+### 2) Easy for beginners, even more convenient for experienced users
+- Even without much knowledge of RisuAI, you can make a character with just a few simple requests
+- For experienced users, it becomes an even more convenient tool
+  - Use other projects as references
+  - Card review and script syntax checking
+  - Undo/redo and version history
+  - Token usage and estimated cost at a glance
+  - Text editing tools that save a large amount of tokens even on large-scale text edits
+  - Lower costs through caching optimization
+  - Detailed image generation features such as inpainting, Enhance, upscaling and Precise Reference
+  - Share data through PC ↔ mobile sync, and use PC features from your phone
+  - Give the LLM a browser and let it handle detailed research
+  - The LLM can split a job into parts and work through them on its own
 
-### 3) Presets, templates and references out of the box
-- Starter templates for characters and personas.
-- Built-in presets and base templates for image generation.
-- Built-in reference material (RisuAI syntax and more) so the AI gets it right from the start.
+### 3) Ready-to-use presets, templates and material
+- Templates are ready for everything from character and persona descriptions to image generation
+- RisuAI CBS, script syntax and related references are built in
+- No need to hunt for templates or make your own — the basic templates are fully prepared
 
-### 4) Many providers, one connection to start
-- Connect to a wide range of AI providers and models.
-- No complicated setup: **connect a single provider** and start creating right away.
-- Multiple API keys per provider, automatic retry, and long-response continuation.
+### 4) Many providers — connect one and start
+- Works with many AI providers and models
+- No complicated setup: **connect just one provider** and you can start working right away
 
 ## Download
 
@@ -54,19 +57,15 @@ Get it from [**Releases**](https://github.com/moonrize1428/supergen_united_relea
 
 | Platform | File |
 |---|---|
-| Android | `SGU-<version>-android.apk` |
-| Windows | `SGU-<version>-win-x64-setup.exe` (installer) · `SGU-<version>-win-x64.7z` (portable) |
-| macOS | `SGU-<version>-mac-arm64.zip` (Apple Silicon) · `SGU-<version>-mac-x64.zip` (Intel) |
-| Linux | `SGU-<version>-linux-x64.AppImage` · `SGU-<version>-linux-x64.tar.xz` |
+| Android | `.apk` |
+| Windows · macOS · Linux | `.zip` / `.tar.gz` |
 
-From 1.5.6 the app checks for new versions by itself (Settings › Check for updates).
-
-> AI features need an API key for your chosen provider; image generation needs a NovelAI subscription.
+> AI features need an API key for the provider you use, and image generation needs a NovelAI subscription.
 
 ## License
 
 [PolyForm Noncommercial License 1.0.0](LICENSE)
 
-Free to use, modify and share for personal, study, hobby and other noncommercial purposes. **Commercial use is not permitted.**
+You may freely use, modify and redistribute it for personal, learning, hobby or non-profit purposes. **Commercial use is not allowed.**
 
-Anything you create with SGU (character cards, personas, modules, plugins, generated images, etc.) is not covered by this license and may be used freely, including commercially.
+What you make with SGU (character cards, personas, modules, plugins, generated images, etc.) is not restricted by this license.
