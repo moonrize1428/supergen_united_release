@@ -55,10 +55,13 @@
 
 [**Releases**](https://github.com/moonrize1428/supergen_united_release/releases) から入手できます。
 
-| プラットフォーム | ファイル |
-|---|---|
-| Android | `.apk` |
-| Windows · macOS · Linux | `.zip` / `.tar.gz` |
+| プラットフォーム | ファイル | 説明 |
+|---|---|---|
+| Android | `SGU-<バージョン>-android.apk` | ダウンロードしてインストール |
+| Windows | `SGU-<バージョン>-win-x64-setup.exe` | インストーラー版(通常はこちら) |
+| Windows | `SGU-<バージョン>-win-x64.7z` | ポータブル版(インストール不要)。展開して実行。ウイルス対策ソフトがインストーラーをブロックする場合はこちら |
+| macOS | `SGU-<バージョン>-mac-arm64.zip` / `-mac-x64.zip` | Apple Silicon(M1 以降)/ Intel。署名されていないアプリのため、初回起動時に許可が必要です |
+| Linux | `SGU-<バージョン>-linux-x64.AppImage` / `.tar.xz` | AppImage は実行権限を付けてそのまま実行、tar.xz は展開して実行 |
 
 > AI 機能を使うには利用するプロバイダーの API キーが、画像生成には NovelAI のサブスクリプションが必要です。
 
